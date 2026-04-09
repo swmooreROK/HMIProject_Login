@@ -215,7 +215,7 @@ Children:
   - Name: StartingUser
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Users/Anonymous"
+    Value: "/Objects/HMIProject_Login/Security/Users/Operator"
     Children:
     - Name: Kind
       Type: PropertyType
